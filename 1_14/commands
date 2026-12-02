@@ -1,0 +1,4 @@
+docker build -f Dockerfile.frontend -t hello-frontend:env ..
+docker build -f Dockerfile.backend -t hello-backend:env ..
+docker run -p 8080:8080 hello-backend:env
+docker run -p 5001:5001 hello-frontend:env

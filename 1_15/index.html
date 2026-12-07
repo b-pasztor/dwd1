@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A short about page by Balazs Pasztor, running in a Docker container." />
+    <title>About | Balazs Pasztor</title>
+  </head>
+  <body>
+    <header>
+      <span class="logo">BP</span>
+      <button id="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+    </header>
+
+    <main>
+      <h1>Hi, I'm Balazs.</h1>
+
+      <section>
+        <h2>What I'm up to</h2>
+        <p>
+          As part of my job, I build and maintain the infrastructure that tests and pipelines run on.
+          Lately I've been going back over the fundamentals, Docker first and
+          Kubernetes after, to refresh the key pieces.
+        </p>
+      </section>
+
+      <section>
+        <h2>Why this page exists</h2>
+        <p>
+          It's my homework for
+          <a href="https://courses.mooc.fi/org/uh-cs/courses/devops-with-docker-fall-2026">DevOps with Docker</a>,
+          a course by the University of Helsinki. I've really enjoyed it, and I'd
+          like to finish it with the certificate. The site is small on purpose:
+          the interesting part is the Dockerfile and the image on Docker Hub.
+        </p>
+      </section>
+
+      <section class="build-info">
+        <h2>Build info</h2>
+        <dl>
+          <dt>Version</dt>
+          <dd id="app-version"></dd>
+          <dt>Built</dt>
+          <dd id="build-time"></dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Find me</h2>
+        <p><a href="https://github.com/b-pasztor">github.com/b-pasztor</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Balazs Pasztor</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

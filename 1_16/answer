@@ -1,0 +1,13 @@
+Running app: https://bpasztor-about-me.onrender.com/
+
+I deployed the image from exercise 1.15 (balazspasztor/about-me:1.0.0 on Docker Hub)
+to Render. I created a free web service with "Existing Image" as the source, so Render
+pulls the image from Docker Hub and runs it as is, nothing is rebuilt there.
+I set the PORT environment variable to 3000, because serve listens on that port
+inside the container.
+
+The Dockerfile is in 1_15/Dockerfile. The page shows the version (1.0.0) and the
+build time of the image, so you can see that it is the same image I pushed to Docker Hub.
+
+Note: the free Render service sleeps after 15 minutes without traffic, so the first
+request can take up to a minute.
